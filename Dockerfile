@@ -1,4 +1,4 @@
-FROM python:3.14-slim-trixie@sha256:d7a925f9eb9639a93e455b9f12c167569358818c0f62b51b88edbc8fcf34c421
+FROM python:3.14-slim-trixie@sha256:63a4c7f612a00f92042cbdcc7cdc6a306f38485af0a200b9c89de7d9b1607d15
 
 LABEL maintainer="@jay_townsend1 & @NotoriousRebel1"
 
